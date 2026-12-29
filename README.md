@@ -25,6 +25,7 @@ Then open the app, enter a KAEK, and export what you need.
 
 ```bash
 pnpm check
+pnpm test
 pnpm build
 ```
 
@@ -34,3 +35,5 @@ pnpm build
 - React + TypeScript + Vite
 - Leaflet
 - Browser-side export logic (DXF/GeoJSON/KML)
+
+Optional offline production-browser integration check after building: `PLAYWRIGHT_MODULE=/absolute/path/to/playwright-core/index.mjs CHROMIUM_PATH=/absolute/path/to/chromium pnpm test:browser`. Uses preinstalled tools; external cadastral/TEE/elevation services are fixtures, not live-provider verification. No standalone lint script is defined; TypeScript is not a lint substitute.

@@ -25,5 +25,7 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Check
         run: pnpm check
+      - name: Geometry, export and tooling security regressions
+        run: pnpm test
       - name: Build
         run: pnpm build

@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.10] - 2026-12-29
+
+### Fixed
+- Update active development Vite 7.3.7 to 7.3.8 and Babel semver 6.3.1 to 6.3.2 for virtual-module injection and range-parsing denial of service advisories.
+
+### Added
+- Real geometry/projection, DXF/GeoJSON/KML export and tooling security regression tests in CI.
+- Optional production-browser test for fixture-backed cadastral lookup/navigation and a real DXF download; KML/GeoJSON UI remains intentionally disabled.
+
+### Upgrade Notes
+- Development tooling patches only; no database, deployment configuration or application behavior changes.
+
 ## [0.1.9] - 2026-11-23
 
 ### Changed
